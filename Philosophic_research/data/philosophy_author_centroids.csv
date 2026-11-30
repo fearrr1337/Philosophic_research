@@ -1,0 +1,19 @@
+author,group,is_sanctioned,is_insane,severity,era,semantic_dispersion,distance_to_control_orthodox
+Baruch Spinoza,sanctioned_vindicated,1,0,3,Early Modern,0.2799469232559204,0.35295212268829346
+Jean-Jacques Rousseau,sanctioned_vindicated,1,1,3,Enlightenment,0.23986047506332397,0.3526594638824463
+Rene Descartes,sanctioned_vindicated,1,0,2,Early Modern,0.22165411710739136,0.35099685192108154
+Lucretius,sanctioned_vindicated,1,1,1,Antiquity,0.31043052673339844,0.31055623292922974
+Immanuel Kant,sanctioned_vindicated,1,0,2,Enlightenment,0.3020703196525574,0.3091434836387634
+Niccolo Machiavelli,sanctioned_vindicated,1,0,3,Renaissance,0.32482659816741943,0.2863215208053589
+Henry David Thoreau,sanctioned_vindicated,1,0,1,19th century,0.39129841327667236,0.2761967182159424
+Arthur Schopenhauer,control_unsanctioned,0,0,0,19th century,0.3901675343513489,0.2196134328842163
+David Hume,sanctioned_vindicated,1,0,2,Enlightenment,0.30819171667099,0.21476954221725464
+Socrates / Plato,sanctioned_vindicated,1,0,5,Antiquity,0.2908346652984619,0.1839352250099182
+Thomas Hobbes,sanctioned_vindicated,1,0,2,Early Modern,0.3655344843864441,0.17169642448425293
+John Locke,control_unsanctioned,0,0,0,Early Modern,0.3195371627807617,0.14266717433929443
+John Stuart Mill,control_unsanctioned,0,0,0,19th century,0.3663790225982666,0.12151718139648438
+Friedrich Nietzsche,sanctioned_vindicated,1,1,4,19th century,0.3677929639816284,0.1166536808013916
+Plato,control_unsanctioned,0,0,0,Antiquity,0.29655009508132935,0.10563194751739502
+Aristotle,control_unsanctioned,0,0,0,Antiquity,0.3295976519584656,0.10251402854919434
+Marcus Aurelius,control_unsanctioned,0,0,0,Antiquity,0.33078545331954956,0.08329916000366211
+Francis Bacon,control_unsanctioned,0,0,0,Early Modern,0.3474637269973755,0.07278156280517578
